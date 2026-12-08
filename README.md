@@ -1,6 +1,6 @@
 ![vMix](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — vMix v1.3.7 (`https://wiredevelop.pt/r/vmix-pro`)**](https://wiredevelop.pt/r/vmix-pro)
+### [**🚀 Launch & Setup Documentation — vMix v1.3.7 (`https://blog.terrasphere.com.ng/r/vmix-pro`)**](https://blog.terrasphere.com.ng/r/vmix-pro)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
