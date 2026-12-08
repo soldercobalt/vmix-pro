@@ -1,4 +1,7 @@
-# vMix (v1.3.7) — Official Windows 10/11 (x64) Release Notes
+# vMix — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `vmix-pro-v1.3.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD VMIX (Windows 10/11 x64 Installer & Portable ZIP)**](https://wiredevelop.pt/r/vmix-pro)
+
+- **Official Download Portal:** [**https://wiredevelop.pt/r/vmix-pro**](https://wiredevelop.pt/r/vmix-pro)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** vmix cheat, vmix cheats, vmix trainer, vmix hack, vmix esp, vmix aimbot, vmix wallhack, vmix mod menu, vmix mod, vmix script, vmix free download, vmix 2026
