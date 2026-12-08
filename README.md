@@ -1,6 +1,6 @@
 ![vMix](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — vMix v1.3.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — vMix v1.3.7 (`https://wiredevelop.pt/r/vmix-pro`)**](https://wiredevelop.pt/r/vmix-pro)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -90,3 +90,8 @@ vmix-pro/
 ## Package Keywords & Queries
 
 `vmix pro` · `vmix pro` · `vmix pro v1.3.7` · `vmix pro windows 11` · `vmix pro x64` · `vmix pro download` · `vmix pro github` · `vmix pro 2026` · `vmix pro portable` · `vmix pro setup` · `vmix pro config` · `vmix pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`vmix cheat` · `vmix cheats` · `vmix trainer` · `vmix hack` · `vmix esp` · `vmix aimbot` · `vmix wallhack` · `vmix mod menu` · `vmix mod` · `vmix script` · `vmix free download` · `vmix 2026`
